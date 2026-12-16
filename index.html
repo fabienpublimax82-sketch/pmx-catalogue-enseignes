@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1F26">
+<title>Catalogue enseignes · Publimax (démo)</title>
+<link rel="icon" href="img/icone-192.png">
+<link rel="stylesheet" href="css/base-survey.css?v=c1">
+<link rel="stylesheet" href="css/catalogue.css?v=c1">
+</head>
+<body>
+<!-- Démo interne : prix fictifs, rien n'est envoyé. -->
+<div id="splash"><div class="sp"><img src="img/logo-blanc.png" alt="Publimax"><div class="spbar"><i></i></div><p>Catalogue enseignes</p></div></div>
+
+<div id="cat" class="hid">
+  <div class="top">
+    <img src="img/logo.png" alt="Publimax">
+    <span class="t">Catalogue enseignes <span class="demo-tag">DÉMO</span></span>
+    <a class="btn sm sec" href="https://fabienpublimax82-sketch.github.io/pmx-hub/">Hub</a>
+    <button class="btn sm" id="b_devis">Devis</button>
+  </div>
+  <div class="cbody"><div id="tabs"></div><div class="ccol">
+    <div id="chaps"></div>
+    <div class="bar" id="c_bar">
+      <input class="in" id="c_q" type="search" placeholder="Rechercher un produit, une matière, un script…">
+      <button class="chip on" data-f="all">Tout</button>
+      <button class="chip" data-f="lum">Lumineux</button>
+      <button class="chip" data-f="nonlum">Non lumineux</button>
+      <button class="chip" data-f="script">Avec script Corel</button>
+    </div>
+    <div class="main"><div id="list"></div><div id="info" class="hid"></div></div>
+  </div></div>
+</div>
+
+<div id="recap" class="scr hid" style="padding:0">
+  <div class="top"><button class="btn sm sec" id="r_back">← Catalogue</button><span class="t" id="r_title"></span></div>
+  <div style="padding:14px 12px 60px;max-width:900px;margin:0 auto">
+    <div class="row noprint" style="margin-bottom:12px">
+      <button class="btn" id="r_sage">Exporter pour Sage (CSV)</button>
+      <button class="btn sec" id="r_prt">Imprimer</button>
+      <button class="btn bad" id="r_vider">Vider</button>
+    </div>
+    <div id="r_body"></div>
+  </div>
+</div>
+
+<div id="sheet" class="hid"><div class="p" id="sh_p"></div></div>
+<div id="toast"></div>
+
+<script src="js/catalogue.js?v=c1"></script>
+<script src="js/schemas.js?v=c1"></script>
+<script src="js/export-sage.js?v=c1"></script>
+<script src="js/app.js?v=c1"></script>
+</body>
+</html>

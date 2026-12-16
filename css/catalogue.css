@@ -1,0 +1,50 @@
+/* pmx-catalogue-enseignes : compléments au style Survey */
+#cat .card .im svg{width:100%;height:100%}
+#cat .card .im{cursor:pointer}
+.demo-tag{background:#FFE7CF;color:#7A3D00;font-weight:800;font-size:11px;border-radius:6px;padding:2px 7px;letter-spacing:.03em}
+.top .demo-tag{margin-left:4px}
+.prix-des{font-weight:800;color:var(--acc2)}
+/* fiche */
+.schema-grand{background:#fff;border-radius:16px;box-shadow:0 0 0 1px #E3EAED inset;padding:8px}
+.schema-grand svg{width:100%;height:auto;display:block}
+.desc{color:#2B3B41;line-height:1.5}
+.tarifs{width:100%;border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;font-size:15px}
+.tarifs th{font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);text-align:right;padding:6px 8px;border-bottom:2px solid var(--acc)}
+.tarifs th:first-child{text-align:left}
+.tarifs td{padding:0;border-bottom:1px solid #E6ECEF;text-align:right}
+.tarifs td:first-child{text-align:left;padding:8px;font-weight:700;color:var(--ink)}
+.tarifs td button{width:100%;border:0;background:transparent;font:inherit;padding:9px 8px;text-align:right;cursor:pointer;border-radius:10px;color:var(--fg)}
+.tarifs td button:hover{background:#EEF3F5}
+.tarifs td button.on{background:var(--acc);color:#fff;font-weight:800}
+.unite{font-size:12.5px;color:var(--mute);margin-top:4px}
+.corel{display:flex;gap:12px;align-items:center;background:#0B1F26;color:#fff;border-radius:16px;padding:10px 12px}
+.corel img{width:52px;height:52px;border-radius:10px;background:#fff;flex:none;object-fit:contain}
+.corel .tx{flex:1;min-width:0}.corel .tx b{display:block}.corel .tx small{display:block;color:#9ADDEA;font-size:12.5px}.corel .tx span{display:block;color:#C9D9DE;font-size:13px}
+.corel .btn{height:40px;font-size:14px;padding:0 12px;background:var(--cy);color:var(--ink);box-shadow:none;flex:none}
+.aucun-script{background:#EEF3F5;border-radius:14px;padding:12px;color:var(--mute);font-size:14px}
+.total-ligne{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.total-ligne b{font-size:22px;color:var(--acc2)}
+/* options */
+.nuancier{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.pastille-c{border-radius:14px;background:#fff;box-shadow:0 0 0 1px #E3EAED inset;overflow:hidden;font-size:13px}
+.pastille-c i{display:block;height:54px}
+.pastille-c div{padding:6px 9px}.pastille-c b{display:block;font-size:14px}
+/* devis */
+#recap .rc input.in{min-height:46px;font-size:16px}
+.totaux{display:grid;grid-template-columns:1fr auto;gap:4px 16px;justify-content:end;text-align:right;font-variant-numeric:tabular-nums;margin-top:10px}
+.totaux b{font-size:20px;color:var(--acc2)}
+.rl .pu{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}
+.avert-sage{background:#FFF6CC;color:#4A3D00;border-radius:14px;padding:10px 12px;font-size:13.5px}
+@media print{
+  body{overflow:visible;background:#fff}#cat,#sheet,.noprint,#toast,#splash{display:none!important}
+  #recap{position:static;overflow:visible}#recap::before{display:none}#recap .top{display:none}
+  .rc{box-shadow:none!important;border:1px solid #ccc!important}
+}
+
+/* mobile : recherche pleine largeur, filtres sur une ligne qui défile */
+@media (max-width:600px){
+  #cat .bar{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  #cat .bar::-webkit-scrollbar{display:none}
+  #cat .bar .in{min-width:170px}
+  .top h1,.top .ttl{overflow:hidden;text-overflow:ellipsis}
+}
