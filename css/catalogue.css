@@ -48,3 +48,11 @@
   #cat .bar .in{min-width:170px}
   .top h1,.top .ttl{overflow:hidden;text-overflow:ellipsis}
 }
+
+/* rendus 3D */
+#cat .card .im.rendu{padding:0;background:#dfe2e4;overflow:hidden}
+#cat .card .im.rendu img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.rendu-grand{flex:none;position:relative;border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#eceeef,#c9cdd0);margin-bottom:10px}
+.rendu-grand img{display:block;width:100%;height:420px;object-fit:contain}
+.rendu-grand .tag{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.85)}
+@media (max-width:600px){.rendu-grand img{height:300px}}

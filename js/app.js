@@ -69,7 +69,7 @@
     var n = qteDansDevis(p.id);
     var sc = p.scripts.length ? '<span class="tag g">Script ' + esc(K.SCRIPTS[p.scripts[0]].nom) + '</span>' : '';
     return '<div class="card' + (p.lumineux ? ' cS' : '') + (n ? ' on' : '') + '">' +
-      '<div class="im" data-fiche="' + p.id + '">' + window.SCHEMA(p.schema) + (n ? '<span class="chk">' + n + '</span>' : '') + '</div>' +
+      '<div class="im rendu" data-fiche="' + p.id + '"><img src="img/rendus/' + p.schema + '.jpg?v=c2" alt="" loading="lazy">' + (n ? '<span class="chk">' + n + '</span>' : '') + '</div>' +
       '<div class="bd"><span class="ti">' + esc(p.nom) + '</span><span class="dm">' + esc(p.ref) + ' · dès <span class="prix-des">' + eur(prixMin(p)) + '</span> HT</span>' +
       '<span class="row"><span class="tag' + (p.lumineux ? ' cS' : '') + '">' + (p.lumineux ? 'Lumineux' : 'Non lumineux') + '</span>' + sc + '</span></div>' +
       '<div class="ft"><button class="btn sm" data-fiche="' + p.id + '" style="flex:1">Voir la fiche</button></div></div>';
@@ -121,7 +121,8 @@
     var html = '<div class="hd"><div style="flex:1"><span class="tag g">' + esc(f.nom) + '</span> <span class="tag">' + esc(p.ref) + '</span>' +
       '<h2 style="margin-top:6px">' + esc(p.nom) + '</h2><p class="mute">' + esc(p.sous) + '</p></div>' +
       '<button class="ib" data-act="fermer" aria-label="Fermer">✕</button></div>' +
-      '<div class="schema-grand">' + window.SCHEMA(p.schema) + '</div>' +
+      '<div class="rendu-grand"><img src="img/rendus/' + p.schema + '.jpg?v=c2" alt="Vue 3D"><span class="tag">Vue 3D · illustration</span></div>' +
+      '<div class="sl">Coupe technique</div><div class="schema-grand">' + window.SCHEMA(p.schema) + '</div>' +
       '<p class="desc">' + esc(p.desc) + '</p>';
 
     html += '<div class="sl">Options proposées</div>' + p.options.map(function (o, i) {
